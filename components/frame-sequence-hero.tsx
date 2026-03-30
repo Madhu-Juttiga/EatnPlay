@@ -330,9 +330,9 @@ export function FrameSequenceHero({
     <section
       id="hero-section"
       ref={sectionRef}
-      className="relative h-[400vh]"
+      className="relative h-[340vh] sm:h-[380vh] lg:h-[400vh]"
     >
-      <div ref={pinLayerRef} className="relative h-screen overflow-hidden">
+      <div ref={pinLayerRef} className="relative h-[100svh] min-h-[32rem] overflow-hidden">
         <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
 
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.42),rgba(0,0,0,0.18)_24%,rgba(0,0,0,0.26)_52%,rgba(0,0,0,0.78))]" />
@@ -343,10 +343,10 @@ export function FrameSequenceHero({
           className="absolute inset-0 z-30 flex items-center justify-center bg-black"
         >
           <div className="text-center">
-            <p className="text-xs uppercase tracking-[0.5em] text-gold-200/70">
+            <p className="text-[0.62rem] uppercase tracking-[0.38em] text-gold-200/70 sm:text-xs sm:tracking-[0.5em]">
               Film Sequence Loading
             </p>
-            <div className="mx-auto mt-5 h-px w-28 overflow-hidden bg-white/10">
+            <div className="mx-auto mt-4 h-px w-24 overflow-hidden bg-white/10 sm:mt-5 sm:w-28">
               <div className="h-full w-full origin-left animate-loader bg-gold-200" />
             </div>
           </div>
@@ -355,25 +355,25 @@ export function FrameSequenceHero({
         <div className="absolute inset-0 z-20">
           <div
             ref={introRef}
-            className="absolute inset-x-0 top-1/2 -translate-y-1/2 px-6 text-center"
+            className="absolute inset-x-0 top-1/2 -translate-y-1/2 px-4 text-center sm:px-6"
           >
-            <p className="mb-4 text-xs uppercase tracking-[0.55em] text-gold-200/80">
+            <p className="mb-3 text-[0.62rem] uppercase tracking-[0.38em] text-gold-200/80 sm:mb-4 sm:text-xs sm:tracking-[0.55em]">
               {productName}
             </p>
-            <h1 className="font-display text-5xl uppercase tracking-luxe text-white sm:text-7xl lg:text-[7.5rem]">
+            <h1 className="font-display text-[clamp(2.75rem,14vw,7.5rem)] uppercase tracking-[0.14em] text-white sm:tracking-luxe">
               {brandName}
             </h1>
           </div>
 
-          <div className="absolute inset-0 flex items-center justify-center px-4 sm:px-6">
+          <div className="absolute inset-0 flex items-center justify-center px-3 sm:px-6">
             <div className="relative mx-auto h-full w-full max-w-6xl text-center">
               <div
                 ref={headlineRef}
-                className="absolute inset-x-0 top-[68%] flex -translate-y-1/2 justify-center opacity-0 sm:top-[66%]"
+                className="absolute inset-x-0 bottom-[30%] flex justify-center opacity-0 sm:bottom-[22%] lg:bottom-[24%]"
               >
-                <div className="relative w-full max-w-[94vw] sm:max-w-5xl px-5 sm:px-6">
+                <div className="relative w-full max-w-[94vw] px-4 sm:max-w-5xl sm:px-6">
                   <div className="pointer-events-none absolute inset-x-[12%] top-1/2 h-28 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(0,0,0,0.5),rgba(0,0,0,0.18)_48%,transparent_78%)] blur-2xl sm:h-36" />
-                  <h2 className="relative mx-auto max-w-5xl text-balance font-display text-4xl leading-[0.98] tracking-[-0.03em] text-white drop-shadow-[0_16px_42px_rgba(0,0,0,0.95)] sm:text-6xl lg:text-7xl">
+                  <h2 className="relative mx-auto max-w-5xl text-balance font-display text-[clamp(2rem,10vw,4.5rem)] leading-[1.02] tracking-[-0.035em] text-white drop-shadow-[0_16px_42px_rgba(0,0,0,0.95)]">
                     {headline}
                   </h2>
                 </div>
@@ -381,11 +381,11 @@ export function FrameSequenceHero({
 
               <div
                 ref={taglineRef}
-                className="absolute inset-x-0 top-[72%] flex -translate-y-1/2 justify-center opacity-0 sm:top-[69%]"
+                className="absolute inset-x-0 bottom-[21%] flex justify-center opacity-0 sm:bottom-[15%] lg:bottom-[17%]"
               >
-                <div className="relative w-full max-w-[94vw] sm:max-w-4xl px-5 sm:px-6">
+                <div className="relative w-full max-w-[94vw] px-4 sm:max-w-4xl sm:px-6">
                   <div className="pointer-events-none absolute inset-x-[18%] top-1/2 h-24 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(0,0,0,0.44),rgba(0,0,0,0.14)_52%,transparent_80%)] blur-2xl sm:h-28" />
-                  <p className="relative mx-auto max-w-4xl text-pretty text-base font-light leading-[1.3] tracking-[0.01em] text-white/92 drop-shadow-[0_14px_36px_rgba(0,0,0,1)] sm:text-2xl sm:leading-[1.35]">
+                  <p className="relative mx-auto max-w-4xl text-pretty text-[0.95rem] font-light leading-6 tracking-[0.01em] text-white/92 drop-shadow-[0_14px_36px_rgba(0,0,0,1)] sm:text-xl sm:leading-[1.35] lg:text-2xl">
                     {tagline}
                   </p>
                 </div>
@@ -393,11 +393,11 @@ export function FrameSequenceHero({
 
               <div
                 ref={storyRef}
-                className="absolute inset-x-0 top-[74%] flex -translate-y-1/2 justify-center opacity-0 sm:top-[71%]"
+                className="absolute inset-x-0 bottom-[16%] flex justify-center opacity-0 sm:bottom-[12%] lg:bottom-[13%]"
               >
-                <div className="relative w-full max-w-[95vw] sm:max-w-4xl px-5 sm:px-8">
+                <div className="relative w-full max-w-[95vw] px-4 sm:max-w-4xl sm:px-8">
                   <div className="pointer-events-none absolute inset-x-[10%] top-1/2 h-36 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(0,0,0,0.54),rgba(0,0,0,0.18)_50%,transparent_82%)] blur-3xl sm:h-40" />
-                  <p className="relative mx-auto max-w-3xl text-pretty text-sm leading-6 text-white/86 drop-shadow-[0_14px_40px_rgba(0,0,0,1)] sm:text-lg sm:leading-8">
+                  <p className="relative mx-auto max-w-3xl text-pretty text-[0.82rem] leading-5 text-white/86 drop-shadow-[0_14px_40px_rgba(0,0,0,1)] sm:text-base sm:leading-7 lg:text-lg lg:leading-8">
                     {story}
                   </p>
                 </div>
@@ -406,9 +406,9 @@ export function FrameSequenceHero({
           </div>
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-10 z-20 flex justify-center">
+        <div className="pointer-events-none absolute inset-x-0 bottom-4 z-20 flex justify-center sm:bottom-10">
           <div
-            className={`rounded-full border px-4 py-2 text-[10px] uppercase tracking-[0.42em] transition duration-500 ${
+            className={`rounded-full border px-3 py-2 text-[0.55rem] uppercase tracking-[0.28em] transition duration-500 sm:px-4 sm:text-[10px] sm:tracking-[0.42em] ${
               isLoaded
                 ? "border-gold-200/25 bg-black/25 text-gold-100/60"
                 : "border-white/10 bg-black/40 text-white/45"
